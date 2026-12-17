@@ -1,8 +1,8 @@
 //Print Array: Print all elements of an array using a loop.
 
-class PrintingArray{
+class ArrayPrinter{
     int[] arr = new int[]{3,4,5,5,7};
-    public void Arr(){
+    public void printArr(){
 
         for(int eachMember: arr){
             System.out.print( eachMember+ " ");
@@ -13,8 +13,8 @@ class PrintingArray{
 }
 public class PrintArray{
     public static void main(String[] args) {
-        PrintingArray printArray= new PrintingArray();
-        printArray.Arr();
+        ArrayPrinter printArray= new ArrayPrinter();
+        printArray.printArr();
         
     }
 }
