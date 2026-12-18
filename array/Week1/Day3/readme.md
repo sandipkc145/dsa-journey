@@ -47,8 +47,6 @@ Test your solutions against all of these before calling them done:
    * Find the second-largest *distinct* element in an `int[]` array. Clearly handle cases where no second-largest value exists (e.g., fewer than 2 elements or all values equal).
 3. **Count Even and Odd Elements**
    * Count how many elements in the array are even and how many are odd, making sure negative numbers and `0` are handled accurately.
-4. **Scanner Integration Drill**
-   * Read the array size `n` and elements from the user using `Scanner`, guard against invalid sizes (`n <= 0`), and print the results for Problems 1–3.
 
 ---
 
