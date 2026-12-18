@@ -1,4 +1,4 @@
-
+//finding max and min from the array
 public class LargestSmallest{
 
     public static void minAndMax(int[] arr){
