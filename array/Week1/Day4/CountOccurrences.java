@@ -1,3 +1,4 @@
+//count the target value is occurred to seen how many times
 public class CountOccurrences {
     public static void counter(int[] arr) {
         int target = 2;
