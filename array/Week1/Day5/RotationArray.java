@@ -7,9 +7,6 @@ public class RotationArray {
         for(int i= arr.length-1;i>=k;i--){
             arr[i]=arr[i-k];
 
-          
-
-
         }
 
         arr[0]= lastTemp;
