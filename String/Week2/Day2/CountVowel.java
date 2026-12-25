@@ -13,7 +13,7 @@ public class CountVowel {
             }
             
         }
-        System.err.println("the total number of vowel letter is : "+count);
+        System.out.println("the total number of vowel letter is : "+count);
     }
     
 }
