@@ -4,8 +4,8 @@ public class PalindromeChecker {
 
     public static void stringBuildPalindrome(String args) {
         StringBuilder word = new StringBuilder(args);
-        StringBuilder reversedword= word.reverse();
-        if(reversedword.equals(word)){
+        String reversedword= word.reverse().toString();
+        if(reversedword.equals(word.toString())){
             System.out.println("Stringbuilder: this is palindrome");
         }else{
             System.out.println("Stringbuilder: this is not a palindrome");
