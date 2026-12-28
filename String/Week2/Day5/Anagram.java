@@ -1,4 +1,5 @@
 import java.util.Arrays;
+//instead of using the array.sort(firstone) i tried my algorrith to test, it runs on ascii value
 public class Anagram{
     public static void main(String[] args) {
         String one = "care";
