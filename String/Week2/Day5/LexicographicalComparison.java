@@ -4,8 +4,18 @@ public class LexicographicalComparison {
 
     public static void compareStrings(String first, String second) {
 
-            System.out.println(first.compareTo(second));// subtract the first length by second 
+            System.out.println(first.compareTo(second));// subtract the first length by second through ascii value 
+                    /* It immediately finds that a comes before b.
 
+                    Their Unicode values are:
+                    - a = 97
+                    - b = 98
+                    So Java calculates:
+                    \[
+                    97 - 98 = -1
+                    \]
+
+                    That's why you get -1. */
     }
 
     public static void main(String[] args) {
