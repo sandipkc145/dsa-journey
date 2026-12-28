@@ -26,9 +26,9 @@ All solutions in this repository will be implemented using Java.
 
 | # | Topic | Status |
 |---|---|---|
-| 01 | Arrays | 🔄 Upcoming |
-| 02 | Strings | ⏳ Pending |
-| 03 | Linked Lists | ⏳ Pending |
+| 01 | Arrays | Finished |
+| 02 | Strings | ⏳ Ongoing |
+| 03 | Linked Lists | ⏳ Upcomming |
 | 04 | Stacks and Queues | ⏳ Pending |
 | 05 | Recursion and Backtracking | ⏳ Pending |
 | 06 | Searching and Sorting | ⏳ Pending |
