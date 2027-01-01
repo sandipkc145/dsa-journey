@@ -1,92 +1,115 @@
-# Java DSA Journey – Week 3, Day 2
+# Week 3 - Day 2: Binary Search Fundamentals
 
 **Date:** January 1, 2027  
-**Topic:** Binary Search Fundamentals  
-**Language:** Java  
-**Week:** 3 – Searching and Sorting
+**Author:** Sandip KC  
+**Topic:** Java DSA – Searching Algorithms
 
-## Today's Goal
+## Learning Objectives
 
-Understand how Binary Search works, why it requires a sorted array, and how to implement iterative Binary Search using Java.
+Today I learned the fundamentals of Binary Search and how it works with sorted arrays.
 
-## Topics Covered
+Topics I studied:
 
-- What is Binary Search?
-- Difference between Linear Search and Binary Search.
-- Why Binary Search requires sorted arrays.
-- Understanding search boundaries.
+- Understanding Binary Search.
+- Why Binary Search requires a sorted array.
 - Understanding `start`, `end`, and `mid`.
-- Calculating the middle index.
-- Dividing the search space into two halves.
-- Understanding how Binary Search eliminates unnecessary comparisons.
-- Handling cases where the target element is not found.
+- Finding the middle index.
+- Using `while` loops for Binary Search.
+- Comparing the target with `arr[mid]`.
+- Updating search boundaries.
+- Understanding when to return an index and when to return `-1`.
 
-## Java Concepts Practised
+## What I Learned
 
-- `while` loops
-- `if`, `else if`, and `else`
-- Integer division
-- Array indexing
-- Updating variables
-- Returning values from methods
+Binary Search is an efficient searching algorithm that works on sorted arrays.
 
-## Binary Search Logic
+Instead of checking every element one by one, I check the middle element and eliminate half of the search space in each iteration.
 
-1. Initialize the starting and ending indexes.
-2. Calculate the middle index.
-3. Compare the middle element with the target.
-4. If they match, return the middle index.
-5. If the target is greater, search the right half.
-6. If the target is smaller, search the left half.
-7. Continue until the target is found or the search range becomes empty.
+I learned these important rules:
+
+| Condition | Action |
+|---|---|
+| `target == arr[mid]` | Return `mid` |
+| `target > arr[mid]` | Search right half |
+| `target < arr[mid]` | Search left half |
+| `start > end` | Return `-1` |
+
+I also learned that:
+
+- `start = 0`
+- `end = arr.length - 1`
+- `mid = start + (end - start) / 2`
+- `while (start <= end)` allows me to check the last remaining element.
+
+## Mistakes I Made
+
+While implementing Binary Search, I made several mistakes. These mistakes helped me understand the algorithm better.
+
+**1. Incorrect middle calculation**
+
+Initially, I used:
+
+`(start - end) / 2`
+
+This was incorrect. I learned that I need to calculate the middle using the starting and ending boundaries.
+
+**2. Comparing the target with the middle index**
+
+I initially compared the target with `mid` instead of `arr[mid]`.
+
+I understood that `mid` represents an index, while `arr[mid]` represents the actual array value.
+
+**3. Updating the boundaries incorrectly**
+
+At first, I tried assigning `mid` directly to the boundaries.
+
+I learned that I must eliminate the middle element after checking it:
+
+- `start = mid + 1`
+- `end = mid - 1`
+
+**4. Confusing increment and decrement**
+
+I experimented with `mid++`, `++mid`, and `--mid`.
+
+I learned the difference between pre-increment and post-increment and understood why writing `mid + 1` and `mid - 1` makes my code easier to read.
+
+**5. Reversing the search condition**
+
+I initially used the wrong comparison when deciding which half to search.
+
+I corrected my understanding:
+
+- If the target is greater than the middle value, I move right.
+- If the target is smaller than the middle value, I move left.
+
+**6. Understanding the loop condition**
+
+I initially considered using `while (start < end)`.
+
+I learned why `while (start <= end)` is important: even when only one element remains, I still need to check it.
 
 ## Practice Problems
 
-- Implement iterative Binary Search from scratch.
-- Search for an existing element in a sorted array.
-- Handle a target that does not exist.
-- Search for the first element.
-- Search for the last element.
-- Test arrays with an even and odd number of elements.
-
-## Algorithm Analysis
-
-| Case | Time Complexity |
-|---|---|
-| Best Case | O(1) |
-| Average Case | O(log n) |
-| Worst Case | O(log n) |
-
-**Space Complexity:** O(1) for iterative Binary Search.
-
-## Linear Search vs Binary Search
-
-| Feature | Linear Search | Binary Search |
-|---|---|---|
-| Array requirement | Unsorted or sorted | Sorted |
-| Search method | One by one | Divide and conquer |
-| Worst-case time | O(n) | O(log n) |
-| Extra space | O(1) | O(1) |
-
-## Key Takeaways
-
-- Understood the importance of sorted arrays in Binary Search.
-- Learned how search boundaries work.
-- Understood how to calculate the middle index.
-- Learned how to eliminate half of the search space.
-- Practised using `while` loops for searching.
-- Understood why Binary Search is faster for large sorted arrays.
+1. Implement basic iterative Binary Search.
+2. Search for a target that does not exist in the array.
+3. Search for the first element.
+4. Search for the last element.
+5. Test Binary Search with an even-length array.
+6. Test Binary Search with an odd-length array.
+7. Test Binary Search with a single-element array.
 
 ## Progress
 
-- Understand Binary Search logic.
-- Implement iterative Binary Search independently.
-- Test different target positions.
-- Explain the algorithm without looking at notes.
-- Understand its time and space complexity.
+Today I implemented Binary Search and corrected my mistakes through practice.
+
+I can now understand how the search boundaries move and why half of the array can be eliminated in each iteration.
+
+I also feel more confident solving this type of problem independently.
+
+**Next Goal:** Continue practicing Binary Search with different test cases and edge cases.
 
 ---
 
-**Next:** Week 3 – Day 3: Binary Search Variations
-
-**Goal:** Explore different applications and variations of Binary Search.
+**Week 3 | Day 2 Completed**  
+*Sandip KC*
