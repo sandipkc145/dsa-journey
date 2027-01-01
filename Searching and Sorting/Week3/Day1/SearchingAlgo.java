@@ -3,7 +3,7 @@ public class SearchingAlgo{
         int index=-1;
         for(int i=0; i<arr.length;i++){
             if (arr[i]==target){
-                index=arr[i];
+                index=i;
             }
         }
 
